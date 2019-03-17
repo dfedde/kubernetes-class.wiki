@@ -16,6 +16,7 @@ Class:
 
 Goal:
 - rolling deploy of a static site
+- deploy K8s web admin thing
 - Simple redis 
 - chaos testing
   - kill a container
