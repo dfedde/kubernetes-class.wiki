@@ -5,18 +5,19 @@ Sunday Mar 17 19
 # Notes
 
 Class:
-upgrades
-basic pod setup
-get into a pod
-look at logs
+- upgrades
+- basic pod setup
+- get into a pod
+- look at logs
 
-Touble shooting
+- Touble shooting
 
-build a pod by hand
+- build a pod by hand
 
 Goal:
-rolling deploy of a static site
-
-Simple redis 
-chaos testing
+- rolling deploy of a static site
+- Simple redis 
+- chaos testing
+  - kill a container
+  - kill a process in a container to trigger unhealthy status
 
