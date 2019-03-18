@@ -9,9 +9,7 @@ Class:
 - basic pod setup
 - get into a pod
 - look at logs
-
-- Touble shooting
-
+- Troubleshooting
 - build a pod by hand
 
 Goal:
@@ -22,3 +20,5 @@ Goal:
   - kill a container
   - kill a process in a container to trigger unhealthy status
 
+Potential Apps to Deploy:
+- [EatMe](https://github.com/chuyangliu/eatme): nginx + spring boot + redis. Requires(?) websockets.
